@@ -66,3 +66,12 @@ for data frame which has multiple index.
 pd.melt(df, id_vars='country', value_vars=[2010, 2011, 2012])  
  [ref](https://hackernoon.com/reshaping-data-in-python-fa27dda2ff77)  
 
+
+
+# Tidy Data in Python
+
+
+
+
+[ref](http://www.jeannicholashould.com/tidy-data-in-python.html)
+
