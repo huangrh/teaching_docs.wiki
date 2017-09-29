@@ -30,3 +30,4 @@ fp.close()
 \# To load back:  
 > simplejson.load(f) to read back what's been written. 
 
+[Ref](https://stackoverflow.com/questions/899103/writing-a-list-to-a-file-with-python)
