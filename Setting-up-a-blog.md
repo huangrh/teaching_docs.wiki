@@ -4,5 +4,6 @@ ref: http://jmcglone.com/guides/github-pages/
 
 [blogging-with-rmarkdown-knitr-and-jekyll](https://www.r-bloggers.com/blogging-with-rmarkdown-knitr-and-jekyll/)
 
-[liquid: a template engine used by jekyll/](https://shopify.github.io/liquid/)
+[liquid: a template engine used by jekyll/](https://shopify.github.io/liquid/): 
+> Liquid is an open-source template language created by Shopify and written in Ruby
 
