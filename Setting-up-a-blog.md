@@ -11,3 +11,5 @@ ref: http://jmcglone.com/guides/github-pages/
 
 [permalinks as defined _config.yml](http://jekyllrb.com/docs/permalinks/)
 
+[pagination](http://jekyllrb.com/docs/pagination/)
+
