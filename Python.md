@@ -45,13 +45,14 @@ fp.close()
 
 - A bit confusingly, pandas dataframes also come with a pivot_table method, which is a generalization of the pivot method. Whenever you have duplicate values for one index/column pair, you need to use the pivot_table. Let’s look at one example. 
 
-> In  : df_cookies.pivot_table(index='date',
->                            columns='name',
->                             values='cookies_sold'
->                             aggfunc='sum')
-> Out :
-> name        George  Lisa  Michael
-> date
-> 2000-01-01  3       7     3
-> [ref](https://hackernoon.com/reshaping-data-in-python-fa27dda2ff77)  
+> In  : df_cookies.pivot_table(index='date',  
+>                            columns='name',  
+>                             values='cookies_sold'  
+>                             aggfunc='sum')  
+> Out :  
+> name        George  Lisa  Michael  
+> date  
+> 2000-01-01  3       7     3  
+
+ [ref](https://hackernoon.com/reshaping-data-in-python-fa27dda2ff77)  
 
