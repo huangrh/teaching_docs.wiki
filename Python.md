@@ -31,3 +31,27 @@ fp.close()
 > simplejson.load(f) to read back what's been written. 
 
 [Ref](https://stackoverflow.com/questions/899103/writing-a-list-to-a-file-with-python)
+
+
+# pandas data frame transform
+
+\# From long to wide  
+> df.pivot(index='date', columns='name', values='dollars')  
+- Whatever column you specify as the columns argument will be used to create new columns (each unique entry will form a new column).    
+- The column you specify as the values argument will form the values of those columns, and the index will be made up of… you guessed it, the column you specify as the index argument.  
+- The format of this table can be referred to as:
+- - wide format, because the table is now wider rather than longer.
+-- unstacked format, because the individual observations (one person/one date) are no longer stacked on top of each other.
+
+- A bit confusingly, pandas dataframes also come with a pivot_table method, which is a generalization of the pivot method. Whenever you have duplicate values for one index/column pair, you need to use the pivot_table. Let’s look at one example. 
+
+> In  : df_cookies.pivot_table(index='date',
+>                            columns='name',
+>                             values='cookies_sold'
+>                             aggfunc='sum')
+> Out :
+> name        George  Lisa  Michael
+> date
+> 2000-01-01  3       7     3
+> [ref](https://hackernoon.com/reshaping-data-in-python-fa27dda2ff77)  
+
