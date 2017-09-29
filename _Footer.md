@@ -1,1 +1,1 @@
-By: [Ren-Huai Huang](huangrenhuai@gmail.com) 
+[Ren-Huai Huang]() 
