@@ -33,9 +33,9 @@ fp.close()
 [Ref](https://stackoverflow.com/questions/899103/writing-a-list-to-a-file-with-python)
 
 
-# pandas data frame transform
+# pandas data frame reshaping   
 
-\# From long to wide  
+### 1. From long to wide  
 > df.pivot(index='date', columns='name', values='dollars')  
 - Whatever column you specify as the columns argument will be used to create new columns (each unique entry will form a new column).    
 - The column you specify as the values argument will form the values of those columns, and the index will be made up of… you guessed it, the column you specify as the index argument.  
@@ -45,11 +45,24 @@ fp.close()
 
 - A bit confusingly, pandas dataframes also come with a pivot_table method, which is a generalization of the pivot method. Whenever you have duplicate values for one index/column pair, you need to use the pivot_table. Let’s look at one example. 
 
+### 2. plus aggregation  
 > In  : df_cookies.pivot_table(index='date', columns='name',  values='cookies_sold', aggfunc='sum')  
 > Out :  
 > name        George  Lisa  Michael  
 > date  
 > 2000-01-01  3       7     3  
 
+### 3. Transposing data  
+> df.T
+
+### 4. melt: from wide to long   
+
+### 5. Stacking and unstacking data  
+for data frame which has multiple index.  
+>  df_multi = df.set_index(['date', 'name'])   
+>  df_multi.unstack()  
+
+
+pd.melt(df, id_vars='country', value_vars=[2010, 2011, 2012])  
  [ref](https://hackernoon.com/reshaping-data-in-python-fa27dda2ff77)  
 
