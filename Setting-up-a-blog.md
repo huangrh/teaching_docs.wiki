@@ -6,5 +6,8 @@ ref: http://jmcglone.com/guides/github-pages/
 
 [liquid: a template engine used by jekyll/](https://shopify.github.io/liquid/): 
 - Liquid is an open-source template language created by Shopify and written in Ruby
+
 [Yaml from matter](http://jekyllrb.com/docs/frontmatter/)
+
+[permalinks as defined _config.yml](http://jekyllrb.com/docs/permalinks/)
 
