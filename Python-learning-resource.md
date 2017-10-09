@@ -1,1 +1,1 @@
-[full stack python](https://www.fullstackpython.com/static-site-generator.html)
+1. [full stack python](https://www.fullstackpython.com/static-site-generator.html)
